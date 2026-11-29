@@ -1,15 +1,15 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0,0a0a0a,100,2563eb&height=200&section=header&text=Divyam%20Verma&fontSize=52&fontColor=ffffff&fontAlignY=60&desc=Stablecoin%20Infrastructure%20Engineer&descSize=18&descAlignY=78&descColor=93c5fd&animation=fadeIn" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0,0a0a0a,100,2563eb&height=200&section=header&text=Divyam%20Verma&fontSize=52&fontColor=ffffff&fontAlignY=60&desc=Software%20Engineer%20%C2%B7%20System%20Internals&descSize=18&descAlignY=78&descColor=93c5fd&animation=fadeIn" />
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=Rust+%C2%B7+Tauri+%C2%B7+TypeScript+%C2%B7+Solana+%C2%B7+Ethereum;Building+wallet+systems+and+stablecoin+payment+rails;Velm+%E2%80%94+specialist+stablecoin+infra+studio;Kite+%C2%B7+Coin+%C2%B7+HonestMoney+%C2%B7+Fittour)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=620&lines=Software+Engineer+at+Moi+Technology;System+internals%2C+built+in+public;Linux+%C2%B7+Memory+%C2%B7+Runtimes+%C2%B7+Containers;Rust+%C2%B7+TypeScript+%C2%B7+Fintech)](https://git.io/typing-svg)
 
 <br/>
 
 [![Website](https://img.shields.io/badge/divyamverma.com-0a0a0a?style=for-the-badge&logo=astro&logoColor=white)](https://divyamverma.com)
-[![Velm](https://img.shields.io/badge/velm.in-2563eb?style=for-the-badge&logoColor=white)](https://velm.in)
+[![zero260](https://img.shields.io/badge/zero260-2563eb?style=for-the-badge&logoColor=white)](https://zero260.divyamverma.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vermadivyam)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AskDivyam)
 [![Email](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyamverma125@gmail.com)
@@ -32,52 +32,48 @@
 
 ## ⚡ About
 
-Product engineer with four years shipping production fintech — a self-healing sync engine ingesting the entire Indian mutual fund universe (12K+ funds, 300+ fields) every month with zero data loss, and a portfolio risk-profiling algorithm running live for thousands of users.
+Software Engineer at **Moi Technology**, the company behind the AuraGold digital gold and silver trading app. Based in Bengaluru.
 
-Now channeling the same systems discipline into **stablecoin infrastructure**: wallet architecture, payment rails, blockchain backends, and transaction signing systems.
+Before this I was Lead Developer at **Pluto Money**, a SEBI-registered fintech, where I led a team of three. I have 3+ years of building consumer fintech end to end.
 
-Running **[Velm](https://velm.in)** — a specialist engineering studio building infrastructure for companies integrating stablecoins and crypto payment systems.
+Outside work I dig into system internals (Linux, memory, runtimes and containers) and write it up at **[zero260](https://zero260.divyamverma.com)**.
 
 ---
 
-## 🛠️ What I'm Building
+## 💼 Experience
+
+| Role | Company | When |
+|---|---|---|
+| Software Engineer | Moi Technology (AuraGold) | Jun 2026 to present |
+| Lead Developer, earlier Full-Stack and Flutter Developer | Pluto Money | Jan 2024 to Jun 2026 |
+| Full-Stack Developer | TechQrt | Jun 2023 to Oct 2023 |
+
+Some things I built at Pluto Money:
+
+- A portfolio allocation engine with SEBI riskometer based suitability checks
+- A mutual fund data sync pipeline covering 12,212 funds and 300+ fields, safe to replay
+- BSE Star MF order routing for mutual fund buy and sell
+
+---
+
+## 🛠️ Side Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🪁 [Kite](https://kite.velm.in)** &nbsp; ![Live](https://img.shields.io/badge/v0.19.0-2563eb?style=flat-square&logoColor=white)
+**🪁 Kite**
 
-Desktop API client + webhook inspector + localhost tunnel + SSH. Postman, ngrok, and webhook.site — one native binary.
+Desktop API client, webhook inspector, localhost tunnel and SSH in one native app.
 
-`Tauri 2` `Rust` `React 19` `MongoDB`
-
-</td>
-<td width="50%" valign="top">
-
-**🪙 Coin** &nbsp; ![Building](https://img.shields.io/badge/building-f59e0b?style=flat-square&logoColor=white)
-
-Non-custodial crypto wallet. Keys generated, encrypted, and stored on-device only. Signing in Rust, broadcasting direct to chain RPCs. Never custodial.
-
-`Tauri 2` `Rust` `React 19` `Vite 7`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**💰 [HonestMoney](https://honestmoney.in)** &nbsp; ![Expanding](https://img.shields.io/badge/expanding-7c3aed?style=flat-square&logoColor=white)
-
-Independent personal-finance platform. 595 articles + 14 calculators + ~213K programmatic finance data pages queued (IFSC, TDS, MICR, mutual funds).
-
-`Astro 6` `Tailwind 4` `Railway`
+`Tauri 2` `Rust` `React 19`
 
 </td>
 <td width="50%" valign="top">
 
-**🏥 [Fittour](https://fittour.in)** &nbsp; ![Live](https://img.shields.io/badge/live-16a34a?style=flat-square&logoColor=white)
+**🏥 [Fittour](https://fittour.in)**
 
-India-focused health information platform. Expert-verified guides across 12 medical verticals. Engineered for 10M PV/month on a pure-static Astro stack.
+India focused health information platform, built and run solo.
 
 `Astro 6` `Tailwind 4` `Railway`
 
@@ -100,13 +96,6 @@ India-focused health information platform. Expert-verified guides across 12 medi
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 
-**Blockchain**
-
-![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Web3.js](https://img.shields.io/badge/Web3.js-F16822?style=flat-square&logo=web3dotjs&logoColor=white)
-![Anchor](https://img.shields.io/badge/Anchor-9945FF?style=flat-square&logoColor=white)
-
 </td>
 <td valign="top" width="33%">
 
@@ -117,7 +106,8 @@ India-focused health information platform. Expert-verified guides across 12 medi
 ![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 </td>
 <td valign="top" width="33%">
@@ -128,6 +118,7 @@ India-focused health information platform. Expert-verified guides across 12 medi
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GH_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
@@ -165,27 +156,12 @@ India-focused health information platform. Expert-verified guides across 12 medi
 
 ## ✍️ Writing
 
-Engineering deep-dives, architecture decisions, and what shipping production systems actually looks like.
-
-| Platform | What's there |
+| Where | What's there |
 |---|---|
-| [divyamverma.com/writing](https://divyamverma.com/writing) | Long-form essays — systems design, fintech architecture, indie building |
-| [Medium / @vermadivyam](https://medium.com/@vermadivyam) | Back catalogue |
-| [X / @AskDivyam](https://x.com/AskDivyam) | Short-form · build-in-public |
-
----
-
-## 🤝 Work Together
-
-Building stablecoin payment infrastructure, a wallet system, or blockchain backend and need a senior engineer who's shipped production crypto systems?
-
-Velm takes on a small number of specialist retainer engagements — wallet infra builds, stablecoin payment integrations, blockchain backend engineering, and crypto systems audits.
-
-<div align="center">
-
-**[→ velm.in](https://velm.in)** &nbsp;·&nbsp; **[Email](mailto:divyamverma125@gmail.com)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/vermadivyam)**
-
-</div>
+| [zero260](https://zero260.divyamverma.com/blog) | System internals, with source links and code you can run |
+| [divyamverma.com/writing](https://divyamverma.com/writing) | Longer essays |
+| [Medium / @vermadivyam](https://medium.com/@vermadivyam) | Older posts |
+| [X / @AskDivyam](https://x.com/AskDivyam) | Short notes, build in public |
 
 ---
 
